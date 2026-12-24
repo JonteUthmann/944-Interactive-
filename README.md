@@ -41,12 +41,12 @@ Take a closer look at 944 Interactive.
 
 | Platform | Download |
 |---|---|
-| Windows | [Download for Windows](https://github.com/JonteUthmann/944-Interactive/releases/latest) |
-| macOS | [Download for macOS](https://github.com/JonteUthmann/944-Interactive/releases/latest) |
+| Windows | [Download for Windows](https://github.com/JonteUthmann/944-Interactive-/releases/latest) |
+| macOS | [Download for macOS](https://github.com/JonteUthmann/944-Interactive-/releases/latest) |
 
 Visit the Releases page to download the latest version.
 
-**[View all releases](https://github.com/JonteUthmann/944-Interactive/releases)**
+**[View all releases](https://github.com/JonteUthmann/944-Interactive-/releases)**
 
 ---
 
